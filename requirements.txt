@@ -2,5 +2,5 @@
 # PyYAML 5.1 has CVE-2020-1747, CVE-2020-14343 (arbitrary code execution)
 PyYAML==5.1
 # Old requests has known CVEs (e.g. CVE-2014-1830, CVE-2015-2296)
-requests==2.3.0
+requests==2.33.0
 Flask==2.0.0
